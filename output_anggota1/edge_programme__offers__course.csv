@@ -1,0 +1,14 @@
+src_programme,dst_course
+Programme1,InstA_F1_Course1
+Programme2,InstA_F1_Course1
+Programme1,InstA_F1_Course2
+Programme2,InstA_F1_Course2
+ProgrammeA,InstB_F1_Course1
+ProgrammeA,InstB_F1_Course2
+ProgrammeB,InstB_F1_Course2
+ProgrammeH,InstB_F1_Course2
+ProgrammeI,InstB_F1_Course2
+ProgrammeC,InstB_F1_Course2
+ProgrammeE,InstB_F1_Course2
+ProgrammeF,InstB_F1_Course2
+ProgrammeG,InstB_F1_Course2

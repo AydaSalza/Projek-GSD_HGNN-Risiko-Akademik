@@ -1,0 +1,5 @@
+coursecode,comp_code,f_comp_code,f_enrol_suggestion,f_has_prerequisite
+InstA_F1_Course1,FACULTY MAJORING SUBJECT,1,2,0
+InstA_F1_Course2,FACULTY CORE SUBJECT,0,1,0
+InstB_F1_Course1,FACULTY MAJORING SUBJECT,1,6,0
+InstB_F1_Course2,FACULTY CORE SUBJECT,0,2,1

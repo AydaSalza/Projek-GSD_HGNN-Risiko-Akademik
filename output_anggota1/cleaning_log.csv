@@ -1,0 +1,8 @@
+item,jumlah
+Grade dinormalisasi (Cyrillic / titik),135
+Total mahasiswa unik (node),754
+Mahasiswa berisiko (label=1),11
+Total enrollment (busur Mahasiswa-Kelompok),803
+Enrollment dengan aktivitas diskusi,68
+Baris Classactivity tanpa pasangan (dibuang),40
+Baris Attendance (tidak dipakai),25
