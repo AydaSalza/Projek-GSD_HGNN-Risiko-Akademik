@@ -1,0 +1,71 @@
+{
+  "unit_analisis": "Node Mahasiswa (student_id = Institutionname + '_S' + Matricno), 754 node",
+  "task": "Node Classification biner",
+  "label": {
+    "kolom": "label",
+    "1": "berisiko (grade D+, D, E, F pada minimal satu mata kuliah)",
+    "0": "tidak berisiko",
+    "jumlah": {
+      "berisiko": 11,
+      "tidak_berisiko": 743
+    },
+    "pos_weight": 67.55
+  },
+  "node_features": {
+    "student": [
+      "f_n_groups"
+    ],
+    "group": [
+      "f_semester",
+      "f_group_size",
+      "f_n_lecturers"
+    ],
+    "course": [
+      "f_comp_code",
+      "f_enrol_suggestion",
+      "f_has_prerequisite"
+    ],
+    "lecturer": [
+      "f_n_groups_taught",
+      "f_n_students_taught"
+    ],
+    "programme": [
+      "f_n_students"
+    ]
+  },
+  "edge_features": {
+    "student__enrolls__group": [
+      "activity_observed",
+      "log_message_post"
+    ]
+  },
+  "relasi_arah_maju": {
+    "student__enrolls__group": 803,
+    "group__instance_of__course": 28,
+    "lecturer__teaches__group": 32,
+    "student__registered_in__programme": 779,
+    "programme__offers__course": 13
+  },
+  "tidak_dipakai_sebagai_fitur": [
+    "Grade",
+    "Total",
+    "Weightage1-9",
+    "Attendance"
+  ],
+  "alasan_attendance": "kunci Matricno/semester/kelompok tidak cocok dengan Coursegroup",
+  "mooc": "diverifikasi, tidak ada kunci penghubung -> tidak masuk graf",
+  "cv": {
+    "metode": "RepeatedStratifiedKFold (transductive)",
+    "n_folds": 5,
+    "n_repeats": 5,
+    "random_state": 42,
+    "kolom": [
+      "rep0_fold",
+      "rep1_fold",
+      "rep2_fold",
+      "rep3_fold",
+      "rep4_fold"
+    ]
+  },
+  "catatan": "f_semester = urutan kronologis semester per institusi (0-1); f_comp_code = kode kategori integer. Normalisasi fitur dilakukan Anggota 3 saat training."
+}
